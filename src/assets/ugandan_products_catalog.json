@@ -1,0 +1,1959 @@
+{
+  "catalog_version": "1.0.0",
+  "last_updated": "2026-05-08",
+  "image_base_url": "https://cdn.skylineos.com/products/",
+  "image_sizes": {
+    "thumbnail": "80x80",
+    "small": "200x200",
+    "medium": "400x400",
+    "large": "800x800"
+  },
+  "categories": [
+    {
+      "id": "beers",
+      "name": "Beers",
+      "icon": "beer-mug.svg",
+      "display_order": 1
+    },
+    {
+      "id": "spirits",
+      "name": "Spirits & Liquor",
+      "icon": "whiskey-glass.svg",
+      "display_order": 2
+    },
+    {
+      "id": "wines",
+      "name": "Wines",
+      "icon": "wine-glass.svg",
+      "display_order": 3
+    },
+    {
+      "id": "cocktails",
+      "name": "Cocktails",
+      "icon": "cocktail.svg",
+      "display_order": 4
+    },
+    {
+      "id": "soft_drinks",
+      "name": "Soft Drinks",
+      "icon": "soda.svg",
+      "display_order": 5
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "icon": "water-bottle.svg",
+      "display_order": 6
+    },
+    {
+      "id": "juices",
+      "name": "Juices",
+      "icon": "juice.svg",
+      "display_order": 7
+    },
+    {
+      "id": "hot_drinks",
+      "name": "Hot Drinks",
+      "icon": "coffee-cup.svg",
+      "display_order": 8
+    },
+    {
+      "id": "main_meals",
+      "name": "Main Meals",
+      "icon": "plate.svg",
+      "display_order": 9
+    },
+    {
+      "id": "meat_protein",
+      "name": "Meat & Protein",
+      "icon": "drumstick.svg",
+      "display_order": 10
+    },
+    {
+      "id": "fast_food",
+      "name": "Fast Food",
+      "icon": "burger.svg",
+      "display_order": 11
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "icon": "popcorn.svg",
+      "display_order": 12
+    },
+    {
+      "id": "local_delicacies",
+      "name": "Local Delicacies",
+      "icon": "local-food.svg",
+      "display_order": 13
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "icon": "breakfast.svg",
+      "display_order": 14
+    }
+  ],
+  "products": [
+    {
+      "id": "beer_001",
+      "name": "Nile Special",
+      "category": "beers",
+      "image": "beers/nile-special.webp",
+      "description": "Uganda's premium lager beer",
+      "variants": [
+        {
+          "id": "beer_001_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 3500
+        },
+        {
+          "id": "beer_001_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["local", "popular", "lager"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_002",
+      "name": "Bell Lager",
+      "category": "beers",
+      "image": "beers/bell-lager.webp",
+      "description": "Uganda's most popular beer",
+      "variants": [
+        {
+          "id": "beer_002_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 3500
+        },
+        {
+          "id": "beer_002_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["local", "bestseller", "lager"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_003",
+      "name": "Club Beer",
+      "category": "beers",
+      "image": "beers/club-beer.webp",
+      "description": "Premium pilsner from Uganda",
+      "variants": [
+        {
+          "id": "beer_003_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 3500
+        },
+        {
+          "id": "beer_003_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["local", "pilsner"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_004",
+      "name": "Eagle Lager",
+      "category": "beers",
+      "image": "beers/eagle-lager.webp",
+      "description": "Quality lager beer",
+      "variants": [
+        {
+          "id": "beer_004_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 4500
+        }
+      ],
+      "tags": ["local", "lager"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_005",
+      "name": "Tusker Lite",
+      "category": "beers",
+      "image": "beers/tusker-lite.webp",
+      "description": "Light lager beer",
+      "variants": [
+        {
+          "id": "beer_005_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["imported", "light"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_006",
+      "name": "Tusker Lager",
+      "category": "beers",
+      "image": "beers/tusker-lager.webp",
+      "description": "Premium Kenyan lager",
+      "variants": [
+        {
+          "id": "beer_006_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["imported", "lager"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_007",
+      "name": "Guinness",
+      "category": "beers",
+      "image": "beers/guinness.webp",
+      "description": "Classic Irish stout",
+      "variants": [
+        {
+          "id": "beer_007_330ml",
+          "size": "330ml",
+          "unit": "bottle",
+          "suggested_price": 6000
+        },
+        {
+          "id": "beer_007_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["imported", "stout", "premium"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_008",
+      "name": "Pilsner",
+      "category": "beers",
+      "image": "beers/pilsner.webp",
+      "description": "Classic pilsner beer",
+      "variants": [
+        {
+          "id": "beer_008_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 4500
+        }
+      ],
+      "tags": ["pilsner"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_009",
+      "name": "Castle Lite",
+      "category": "beers",
+      "image": "beers/castle-lite.webp",
+      "description": "Premium light lager",
+      "variants": [
+        {
+          "id": "beer_009_330ml",
+          "size": "330ml",
+          "unit": "bottle",
+          "suggested_price": 5500
+        }
+      ],
+      "tags": ["imported", "light", "premium"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "beer_010",
+      "name": "Heineken",
+      "category": "beers",
+      "image": "beers/heineken.webp",
+      "description": "International premium lager",
+      "variants": [
+        {
+          "id": "beer_010_330ml",
+          "size": "330ml",
+          "unit": "bottle",
+          "suggested_price": 6500
+        }
+      ],
+      "tags": ["imported", "premium"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_001",
+      "name": "Uganda Waragi",
+      "category": "spirits",
+      "image": "spirits/uganda-waragi.webp",
+      "description": "Uganda's local gin",
+      "variants": [
+        {
+          "id": "spirit_001_350ml",
+          "size": "350ml",
+          "unit": "bottle",
+          "suggested_price": 12000
+        },
+        {
+          "id": "spirit_001_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 22000
+        },
+        {
+          "id": "spirit_001_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["local", "gin", "popular"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_002",
+      "name": "Bond 7 Whisky",
+      "category": "spirits",
+      "image": "spirits/bond-7.webp",
+      "description": "Local whisky blend",
+      "variants": [
+        {
+          "id": "spirit_002_350ml",
+          "size": "350ml",
+          "unit": "bottle",
+          "suggested_price": 15000
+        },
+        {
+          "id": "spirit_002_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 28000
+        },
+        {
+          "id": "spirit_002_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 4000
+        }
+      ],
+      "tags": ["local", "whisky"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_003",
+      "name": "Gilbeys Gin",
+      "category": "spirits",
+      "image": "spirits/gilbeys.webp",
+      "description": "London dry gin",
+      "variants": [
+        {
+          "id": "spirit_003_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 35000
+        },
+        {
+          "id": "spirit_003_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["gin", "imported"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_004",
+      "name": "Johnnie Walker Black Label",
+      "category": "spirits",
+      "image": "spirits/johnnie-walker-black.webp",
+      "description": "Premium Scotch whisky",
+      "variants": [
+        {
+          "id": "spirit_004_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 120000
+        },
+        {
+          "id": "spirit_004_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 10000
+        }
+      ],
+      "tags": ["whisky", "premium", "imported"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_005",
+      "name": "Johnnie Walker Red Label",
+      "category": "spirits",
+      "image": "spirits/johnnie-walker-red.webp",
+      "description": "Blended Scotch whisky",
+      "variants": [
+        {
+          "id": "spirit_005_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 75000
+        },
+        {
+          "id": "spirit_005_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 7000
+        }
+      ],
+      "tags": ["whisky", "imported"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_006",
+      "name": "Smirnoff Vodka",
+      "category": "spirits",
+      "image": "spirits/smirnoff.webp",
+      "description": "Premium vodka",
+      "variants": [
+        {
+          "id": "spirit_006_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 55000
+        },
+        {
+          "id": "spirit_006_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 6000
+        }
+      ],
+      "tags": ["vodka", "imported"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_007",
+      "name": "Captain Morgan Rum",
+      "category": "spirits",
+      "image": "spirits/captain-morgan.webp",
+      "description": "Spiced rum",
+      "variants": [
+        {
+          "id": "spirit_007_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 60000
+        },
+        {
+          "id": "spirit_007_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 6500
+        }
+      ],
+      "tags": ["rum", "imported"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "spirit_008",
+      "name": "Baileys Irish Cream",
+      "category": "spirits",
+      "image": "spirits/baileys.webp",
+      "description": "Irish cream liqueur",
+      "variants": [
+        {
+          "id": "spirit_008_750ml",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 85000
+        },
+        {
+          "id": "spirit_008_shot",
+          "size": "35ml",
+          "unit": "shot",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["liqueur", "imported", "cream"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "wine_001",
+      "name": "Red Wine (House)",
+      "category": "wines",
+      "image": "wines/red-wine-house.webp",
+      "description": "House red wine",
+      "variants": [
+        {
+          "id": "wine_001_bottle",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 35000
+        },
+        {
+          "id": "wine_001_glass",
+          "size": "150ml",
+          "unit": "glass",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["wine", "red"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "wine_002",
+      "name": "White Wine (House)",
+      "category": "wines",
+      "image": "wines/white-wine-house.webp",
+      "description": "House white wine",
+      "variants": [
+        {
+          "id": "wine_002_bottle",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 35000
+        },
+        {
+          "id": "wine_002_glass",
+          "size": "150ml",
+          "unit": "glass",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["wine", "white"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "wine_003",
+      "name": "Rosé Wine",
+      "category": "wines",
+      "image": "wines/rose-wine.webp",
+      "description": "Refreshing rosé wine",
+      "variants": [
+        {
+          "id": "wine_003_bottle",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 38000
+        },
+        {
+          "id": "wine_003_glass",
+          "size": "150ml",
+          "unit": "glass",
+          "suggested_price": 9000
+        }
+      ],
+      "tags": ["wine", "rosé"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "wine_004",
+      "name": "Sparkling Wine",
+      "category": "wines",
+      "image": "wines/sparkling-wine.webp",
+      "description": "Celebration sparkling wine",
+      "variants": [
+        {
+          "id": "wine_004_bottle",
+          "size": "750ml",
+          "unit": "bottle",
+          "suggested_price": 55000
+        },
+        {
+          "id": "wine_004_glass",
+          "size": "150ml",
+          "unit": "glass",
+          "suggested_price": 12000
+        }
+      ],
+      "tags": ["wine", "sparkling", "celebration"],
+      "stock_unit": "bottles",
+      "is_alcoholic": true
+    },
+    {
+      "id": "cocktail_001",
+      "name": "Mojito",
+      "category": "cocktails",
+      "image": "cocktails/mojito.webp",
+      "description": "Rum, mint, lime, sugar, soda",
+      "variants": [
+        {
+          "id": "cocktail_001_regular",
+          "size": "standard",
+          "unit": "glass",
+          "suggested_price": 15000
+        }
+      ],
+      "tags": ["cocktail", "rum", "refreshing", "popular"],
+      "stock_unit": "servings",
+      "is_alcoholic": true
+    },
+    {
+      "id": "cocktail_002",
+      "name": "Long Island Iced Tea",
+      "category": "cocktails",
+      "image": "cocktails/long-island.webp",
+      "description": "Mixed spirits, cola, lemon",
+      "variants": [
+        {
+          "id": "cocktail_002_regular",
+          "size": "standard",
+          "unit": "glass",
+          "suggested_price": 20000
+        }
+      ],
+      "tags": ["cocktail", "strong", "popular"],
+      "stock_unit": "servings",
+      "is_alcoholic": true
+    },
+    {
+      "id": "cocktail_003",
+      "name": "Margarita",
+      "category": "cocktails",
+      "image": "cocktails/margarita.webp",
+      "description": "Tequila, lime, triple sec",
+      "variants": [
+        {
+          "id": "cocktail_003_regular",
+          "size": "standard",
+          "unit": "glass",
+          "suggested_price": 18000
+        }
+      ],
+      "tags": ["cocktail", "tequila", "citrus"],
+      "stock_unit": "servings",
+      "is_alcoholic": true
+    },
+    {
+      "id": "cocktail_004",
+      "name": "Pina Colada",
+      "category": "cocktails",
+      "image": "cocktails/pina-colada.webp",
+      "description": "Rum, coconut cream, pineapple",
+      "variants": [
+        {
+          "id": "cocktail_004_regular",
+          "size": "standard",
+          "unit": "glass",
+          "suggested_price": 18000
+        }
+      ],
+      "tags": ["cocktail", "rum", "tropical", "creamy"],
+      "stock_unit": "servings",
+      "is_alcoholic": true
+    },
+    {
+      "id": "cocktail_005",
+      "name": "Tequila Sunrise",
+      "category": "cocktails",
+      "image": "cocktails/tequila-sunrise.webp",
+      "description": "Tequila, orange juice, grenadine",
+      "variants": [
+        {
+          "id": "cocktail_005_regular",
+          "size": "standard",
+          "unit": "glass",
+          "suggested_price": 16000
+        }
+      ],
+      "tags": ["cocktail", "tequila", "fruity"],
+      "stock_unit": "servings",
+      "is_alcoholic": true
+    },
+    {
+      "id": "cocktail_006",
+      "name": "Sex on the Beach",
+      "category": "cocktails",
+      "image": "cocktails/sex-on-the-beach.webp",
+      "description": "Vodka, peach schnapps, cranberry, orange",
+      "variants": [
+        {
+          "id": "cocktail_006_regular",
+          "size": "standard",
+          "unit": "glass",
+          "suggested_price": 17000
+        }
+      ],
+      "tags": ["cocktail", "vodka", "fruity"],
+      "stock_unit": "servings",
+      "is_alcoholic": true
+    },
+    {
+      "id": "cocktail_007",
+      "name": "Cosmopolitan",
+      "category": "cocktails",
+      "image": "cocktails/cosmopolitan.webp",
+      "description": "Vodka, cranberry, lime, triple sec",
+      "variants": [
+        {
+          "id": "cocktail_007_regular",
+          "size": "standard",
+          "unit": "glass",
+          "suggested_price": 18000
+        }
+      ],
+      "tags": ["cocktail", "vodka", "elegant"],
+      "stock_unit": "servings",
+      "is_alcoholic": true
+    },
+    {
+      "id": "soft_001",
+      "name": "Coca-Cola",
+      "category": "soft_drinks",
+      "image": "soft-drinks/coca-cola.webp",
+      "description": "Classic cola soft drink",
+      "variants": [
+        {
+          "id": "soft_001_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 2000
+        },
+        {
+          "id": "soft_001_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 3000
+        },
+        {
+          "id": "soft_001_1l",
+          "size": "1L",
+          "unit": "bottle",
+          "suggested_price": 4500
+        },
+        {
+          "id": "soft_001_15l",
+          "size": "1.5L",
+          "unit": "bottle",
+          "suggested_price": 6000
+        }
+      ],
+      "tags": ["soda", "cola", "popular"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "soft_002",
+      "name": "Fanta Orange",
+      "category": "soft_drinks",
+      "image": "soft-drinks/fanta-orange.webp",
+      "description": "Orange flavored soda",
+      "variants": [
+        {
+          "id": "soft_002_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 2000
+        },
+        {
+          "id": "soft_002_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 3000
+        },
+        {
+          "id": "soft_002_1l",
+          "size": "1L",
+          "unit": "bottle",
+          "suggested_price": 4500
+        }
+      ],
+      "tags": ["soda", "orange", "fruity"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "soft_003",
+      "name": "Fanta Blackcurrant",
+      "category": "soft_drinks",
+      "image": "soft-drinks/fanta-blackcurrant.webp",
+      "description": "Blackcurrant flavored soda",
+      "variants": [
+        {
+          "id": "soft_003_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 2000
+        },
+        {
+          "id": "soft_003_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["soda", "blackcurrant", "fruity", "popular"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "soft_004",
+      "name": "Sprite",
+      "category": "soft_drinks",
+      "image": "soft-drinks/sprite.webp",
+      "description": "Lemon-lime soda",
+      "variants": [
+        {
+          "id": "soft_004_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 2000
+        },
+        {
+          "id": "soft_004_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 3000
+        },
+        {
+          "id": "soft_004_1l",
+          "size": "1L",
+          "unit": "bottle",
+          "suggested_price": 4500
+        }
+      ],
+      "tags": ["soda", "lemon-lime", "refreshing"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "soft_005",
+      "name": "Pepsi",
+      "category": "soft_drinks",
+      "image": "soft-drinks/pepsi.webp",
+      "description": "Cola soft drink",
+      "variants": [
+        {
+          "id": "soft_005_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["soda", "cola"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "soft_006",
+      "name": "Stoney Tangawizi",
+      "category": "soft_drinks",
+      "image": "soft-drinks/stoney-tangawizi.webp",
+      "description": "Ginger-flavored soda",
+      "variants": [
+        {
+          "id": "soft_006_300ml",
+          "size": "300ml",
+          "unit": "bottle",
+          "suggested_price": 2000
+        },
+        {
+          "id": "soft_006_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["soda", "ginger", "local-favorite"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "soft_007",
+      "name": "Mountain Dew",
+      "category": "soft_drinks",
+      "image": "soft-drinks/mountain-dew.webp",
+      "description": "Citrus-flavored soda",
+      "variants": [
+        {
+          "id": "soft_007_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["soda", "citrus", "energy"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "water_001",
+      "name": "Rwenzori Water",
+      "category": "water",
+      "image": "water/rwenzori.webp",
+      "description": "Pure mineral water",
+      "variants": [
+        {
+          "id": "water_001_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 1500
+        },
+        {
+          "id": "water_001_1l",
+          "size": "1L",
+          "unit": "bottle",
+          "suggested_price": 2500
+        },
+        {
+          "id": "water_001_15l",
+          "size": "1.5L",
+          "unit": "bottle",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["water", "local", "popular"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "water_002",
+      "name": "Highland Water",
+      "category": "water",
+      "image": "water/highland.webp",
+      "description": "Mountain spring water",
+      "variants": [
+        {
+          "id": "water_002_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 1500
+        },
+        {
+          "id": "water_002_1l",
+          "size": "1L",
+          "unit": "bottle",
+          "suggested_price": 2500
+        }
+      ],
+      "tags": ["water", "local"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "water_003",
+      "name": "Aqua Sipi",
+      "category": "water",
+      "image": "water/aqua-sipi.webp",
+      "description": "Natural spring water",
+      "variants": [
+        {
+          "id": "water_003_500ml",
+          "size": "500ml",
+          "unit": "bottle",
+          "suggested_price": 1500
+        }
+      ],
+      "tags": ["water", "local"],
+      "stock_unit": "bottles",
+      "is_alcoholic": false
+    },
+    {
+      "id": "juice_001",
+      "name": "Mango Juice",
+      "category": "juices",
+      "image": "juices/mango-juice.webp",
+      "description": "Fresh mango juice",
+      "variants": [
+        {
+          "id": "juice_001_300ml",
+          "size": "300ml",
+          "unit": "glass",
+          "suggested_price": 5000
+        },
+        {
+          "id": "juice_001_500ml",
+          "size": "500ml",
+          "unit": "glass",
+          "suggested_price": 7000
+        }
+      ],
+      "tags": ["juice", "mango", "fresh", "popular"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "juice_002",
+      "name": "Passion Fruit Juice",
+      "category": "juices",
+      "image": "juices/passion-fruit-juice.webp",
+      "description": "Fresh passion fruit juice",
+      "variants": [
+        {
+          "id": "juice_002_300ml",
+          "size": "300ml",
+          "unit": "glass",
+          "suggested_price": 5000
+        },
+        {
+          "id": "juice_002_500ml",
+          "size": "500ml",
+          "unit": "glass",
+          "suggested_price": 7000
+        }
+      ],
+      "tags": ["juice", "passion-fruit", "fresh", "local", "popular"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "juice_003",
+      "name": "Pineapple Juice",
+      "category": "juices",
+      "image": "juices/pineapple-juice.webp",
+      "description": "Fresh pineapple juice",
+      "variants": [
+        {
+          "id": "juice_003_300ml",
+          "size": "300ml",
+          "unit": "glass",
+          "suggested_price": 5000
+        },
+        {
+          "id": "juice_003_500ml",
+          "size": "500ml",
+          "unit": "glass",
+          "suggested_price": 7000
+        }
+      ],
+      "tags": ["juice", "pineapple", "fresh"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "juice_004",
+      "name": "Watermelon Juice",
+      "category": "juices",
+      "image": "juices/watermelon-juice.webp",
+      "description": "Fresh watermelon juice",
+      "variants": [
+        {
+          "id": "juice_004_300ml",
+          "size": "300ml",
+          "unit": "glass",
+          "suggested_price": 4500
+        }
+      ],
+      "tags": ["juice", "watermelon", "fresh", "refreshing"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "juice_005",
+      "name": "Avocado Juice",
+      "category": "juices",
+      "image": "juices/avocado-juice.webp",
+      "description": "Creamy avocado juice",
+      "variants": [
+        {
+          "id": "juice_005_300ml",
+          "size": "300ml",
+          "unit": "glass",
+          "suggested_price": 6000
+        }
+      ],
+      "tags": ["juice", "avocado", "fresh", "creamy"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "hot_001",
+      "name": "African Tea",
+      "category": "hot_drinks",
+      "image": "hot-drinks/african-tea.webp",
+      "description": "Traditional milky tea with spices",
+      "variants": [
+        {
+          "id": "hot_001_cup",
+          "size": "cup",
+          "unit": "cup",
+          "suggested_price": 2000
+        }
+      ],
+      "tags": ["tea", "hot", "traditional", "breakfast"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "hot_002",
+      "name": "Coffee",
+      "category": "hot_drinks",
+      "image": "hot-drinks/coffee.webp",
+      "description": "Regular coffee",
+      "variants": [
+        {
+          "id": "hot_002_cup",
+          "size": "cup",
+          "unit": "cup",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["coffee", "hot"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "hot_003",
+      "name": "Espresso",
+      "category": "hot_drinks",
+      "image": "hot-drinks/espresso.webp",
+      "description": "Strong espresso shot",
+      "variants": [
+        {
+          "id": "hot_003_single",
+          "size": "single",
+          "unit": "shot",
+          "suggested_price": 4000
+        },
+        {
+          "id": "hot_003_double",
+          "size": "double",
+          "unit": "shot",
+          "suggested_price": 6000
+        }
+      ],
+      "tags": ["coffee", "espresso", "strong"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "hot_004",
+      "name": "Cappuccino",
+      "category": "hot_drinks",
+      "image": "hot-drinks/cappuccino.webp",
+      "description": "Espresso with steamed milk foam",
+      "variants": [
+        {
+          "id": "hot_004_regular",
+          "size": "regular",
+          "unit": "cup",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["coffee", "cappuccino", "milk"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "hot_005",
+      "name": "Hot Chocolate",
+      "category": "hot_drinks",
+      "image": "hot-drinks/hot-chocolate.webp",
+      "description": "Rich chocolate drink",
+      "variants": [
+        {
+          "id": "hot_005_regular",
+          "size": "regular",
+          "unit": "cup",
+          "suggested_price": 6000
+        }
+      ],
+      "tags": ["chocolate", "hot", "sweet"],
+      "stock_unit": "servings",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_001",
+      "name": "Matooke",
+      "category": "main_meals",
+      "image": "main-meals/matooke.webp",
+      "description": "Steamed plantain bananas, Uganda's staple",
+      "variants": [
+        {
+          "id": "meal_001_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["staple", "local", "plantain", "traditional"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_002",
+      "name": "Rice",
+      "category": "main_meals",
+      "image": "main-meals/rice.webp",
+      "description": "Plain steamed rice",
+      "variants": [
+        {
+          "id": "meal_002_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["staple", "plain"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_003",
+      "name": "Posho (Ugali)",
+      "category": "main_meals",
+      "image": "main-meals/posho.webp",
+      "description": "Maize flour thick porridge",
+      "variants": [
+        {
+          "id": "meal_003_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 4000
+        }
+      ],
+      "tags": ["staple", "local", "traditional"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_004",
+      "name": "Cassava",
+      "category": "main_meals",
+      "image": "main-meals/cassava.webp",
+      "description": "Boiled or fried cassava",
+      "variants": [
+        {
+          "id": "meal_004_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["staple", "root-vegetable"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_005",
+      "name": "Sweet Potatoes",
+      "category": "main_meals",
+      "image": "main-meals/sweet-potatoes.webp",
+      "description": "Boiled sweet potatoes",
+      "variants": [
+        {
+          "id": "meal_005_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 4000
+        }
+      ],
+      "tags": ["staple", "root-vegetable"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_006",
+      "name": "Irish Potatoes",
+      "category": "main_meals",
+      "image": "main-meals/irish-potatoes.webp",
+      "description": "Regular potatoes, boiled or fried",
+      "variants": [
+        {
+          "id": "meal_006_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["staple", "potatoes"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_007",
+      "name": "Pilau",
+      "category": "main_meals",
+      "image": "main-meals/pilau.webp",
+      "description": "Spiced rice with meat",
+      "variants": [
+        {
+          "id": "meal_007_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 12000
+        }
+      ],
+      "tags": ["rice", "spiced", "meat", "popular"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_008",
+      "name": "Chapati",
+      "category": "main_meals",
+      "image": "main-meals/chapati.webp",
+      "description": "Flat unleavened bread",
+      "variants": [
+        {
+          "id": "meal_008_piece",
+          "size": "piece",
+          "unit": "piece",
+          "suggested_price": 1500
+        }
+      ],
+      "tags": ["bread", "flatbread", "popular"],
+      "stock_unit": "pieces",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_009",
+      "name": "Luwombo",
+      "category": "main_meals",
+      "image": "main-meals/luwombo.webp",
+      "description": "Steamed meat/chicken in banana leaves",
+      "variants": [
+        {
+          "id": "meal_009_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 18000
+        }
+      ],
+      "tags": ["traditional", "steamed", "special", "banana-leaves"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meal_010",
+      "name": "Groundnut Sauce",
+      "category": "main_meals",
+      "image": "main-meals/groundnut-sauce.webp",
+      "description": "Peanut sauce (G-nut sauce)",
+      "variants": [
+        {
+          "id": "meal_010_bowl",
+          "size": "bowl",
+          "unit": "bowl",
+          "suggested_price": 6000
+        }
+      ],
+      "tags": ["sauce", "peanut", "traditional"],
+      "stock_unit": "bowls",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_001",
+      "name": "Pork (Ngulu)",
+      "category": "meat_protein",
+      "image": "meat-protein/pork.webp",
+      "description": "Grilled or fried pork",
+      "variants": [
+        {
+          "id": "meat_001_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 15000
+        },
+        {
+          "id": "meat_001_kg",
+          "size": "1kg",
+          "unit": "kg",
+          "suggested_price": 25000
+        }
+      ],
+      "tags": ["pork", "grilled", "bar-favorite", "popular"],
+      "stock_unit": "kg",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_002",
+      "name": "Pork Muchomo",
+      "category": "meat_protein",
+      "image": "meat-protein/pork-muchomo.webp",
+      "description": "Grilled pork skewers",
+      "variants": [
+        {
+          "id": "meat_002_stick",
+          "size": "stick",
+          "unit": "stick",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["pork", "skewer", "grilled", "street-food", "popular"],
+      "stock_unit": "sticks",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_003",
+      "name": "Goat Muchomo",
+      "category": "meat_protein",
+      "image": "meat-protein/goat-muchomo.webp",
+      "description": "Grilled goat skewers",
+      "variants": [
+        {
+          "id": "meat_003_stick",
+          "size": "stick",
+          "unit": "stick",
+          "suggested_price": 3500
+        }
+      ],
+      "tags": ["goat", "skewer", "grilled", "street-food"],
+      "stock_unit": "sticks",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_004",
+      "name": "Beef Muchomo",
+      "category": "meat_protein",
+      "image": "meat-protein/beef-muchomo.webp",
+      "description": "Grilled beef skewers",
+      "variants": [
+        {
+          "id": "meat_004_stick",
+          "size": "stick",
+          "unit": "stick",
+          "suggested_price": 3000
+        }
+      ],
+      "tags": ["beef", "skewer", "grilled"],
+      "stock_unit": "sticks",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_005",
+      "name": "Fried Chicken",
+      "category": "meat_protein",
+      "image": "meat-protein/fried-chicken.webp",
+      "description": "Deep fried chicken",
+      "variants": [
+        {
+          "id": "meat_005_quarter",
+          "size": "quarter",
+          "unit": "piece",
+          "suggested_price": 8000
+        },
+        {
+          "id": "meat_005_half",
+          "size": "half",
+          "unit": "piece",
+          "suggested_price": 15000
+        },
+        {
+          "id": "meat_005_whole",
+          "size": "whole",
+          "unit": "piece",
+          "suggested_price": 28000
+        }
+      ],
+      "tags": ["chicken", "fried", "popular"],
+      "stock_unit": "pieces",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_006",
+      "name": "Grilled Chicken",
+      "category": "meat_protein",
+      "image": "meat-protein/grilled-chicken.webp",
+      "description": "BBQ grilled chicken",
+      "variants": [
+        {
+          "id": "meat_006_quarter",
+          "size": "quarter",
+          "unit": "piece",
+          "suggested_price": 9000
+        },
+        {
+          "id": "meat_006_half",
+          "size": "half",
+          "unit": "piece",
+          "suggested_price": 16000
+        }
+      ],
+      "tags": ["chicken", "grilled", "bbq"],
+      "stock_unit": "pieces",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_007",
+      "name": "Tilapia",
+      "category": "meat_protein",
+      "image": "meat-protein/tilapia.webp",
+      "description": "Fried tilapia fish",
+      "variants": [
+        {
+          "id": "meat_007_small",
+          "size": "small",
+          "unit": "fish",
+          "suggested_price": 12000
+        },
+        {
+          "id": "meat_007_medium",
+          "size": "medium",
+          "unit": "fish",
+          "suggested_price": 18000
+        },
+        {
+          "id": "meat_007_large",
+          "size": "large",
+          "unit": "fish",
+          "suggested_price": 25000
+        }
+      ],
+      "tags": ["fish", "fried", "popular", "lake-fish"],
+      "stock_unit": "fish",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_008",
+      "name": "Nile Perch",
+      "category": "meat_protein",
+      "image": "meat-protein/nile-perch.webp",
+      "description": "Grilled or fried Nile perch",
+      "variants": [
+        {
+          "id": "meat_008_fillet",
+          "size": "fillet",
+          "unit": "plate",
+          "suggested_price": 20000
+        }
+      ],
+      "tags": ["fish", "grilled", "premium"],
+      "stock_unit": "kg",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_009",
+      "name": "Beef Stew",
+      "category": "meat_protein",
+      "image": "meat-protein/beef-stew.webp",
+      "description": "Slow-cooked beef in sauce",
+      "variants": [
+        {
+          "id": "meat_009_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 12000
+        }
+      ],
+      "tags": ["beef", "stew", "sauce"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_010",
+      "name": "Goat Stew",
+      "category": "meat_protein",
+      "image": "meat-protein/goat-stew.webp",
+      "description": "Slow-cooked goat in sauce",
+      "variants": [
+        {
+          "id": "meat_010_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 15000
+        }
+      ],
+      "tags": ["goat", "stew", "sauce"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "meat_011",
+      "name": "Chicken Wings",
+      "category": "meat_protein",
+      "image": "meat-protein/chicken-wings.webp",
+      "description": "Fried or grilled chicken wings",
+      "variants": [
+        {
+          "id": "meat_011_6pc",
+          "size": "6 pieces",
+          "unit": "serving",
+          "suggested_price": 10000
+        },
+        {
+          "id": "meat_011_12pc",
+          "size": "12 pieces",
+          "unit": "serving",
+          "suggested_price": 18000
+        }
+      ],
+      "tags": ["chicken", "wings", "snack", "popular"],
+      "stock_unit": "pieces",
+      "is_alcoholic": false
+    },
+    {
+      "id": "fast_001",
+      "name": "Chips (French Fries)",
+      "category": "fast_food",
+      "image": "fast-food/chips.webp",
+      "description": "Deep fried potato fries",
+      "variants": [
+        {
+          "id": "fast_001_regular",
+          "size": "regular",
+          "unit": "plate",
+          "suggested_price": 5000
+        },
+        {
+          "id": "fast_001_large",
+          "size": "large",
+          "unit": "plate",
+          "suggested_price": 7000
+        }
+      ],
+      "tags": ["fries", "chips", "popular", "side"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "fast_002",
+      "name": "Chips and Chicken",
+      "category": "fast_food",
+      "image": "fast-food/chips-chicken.webp",
+      "description": "Fries with fried chicken",
+      "variants": [
+        {
+          "id": "fast_002_quarter",
+          "size": "quarter chicken",
+          "unit": "plate",
+          "suggested_price": 12000
+        },
+        {
+          "id": "fast_002_half",
+          "size": "half chicken",
+          "unit": "plate",
+          "suggested_price": 18000
+        }
+      ],
+      "tags": ["chips", "chicken", "combo", "bestseller"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "fast_003",
+      "name": "Pizza",
+      "category": "fast_food",
+      "image": "fast-food/pizza.webp",
+      "description": "Various pizza options",
+      "variants": [
+        {
+          "id": "fast_003_small",
+          "size": "small (9 inch)",
+          "unit": "pizza",
+          "suggested_price": 25000
+        },
+        {
+          "id": "fast_003_medium",
+          "size": "medium (12 inch)",
+          "unit": "pizza",
+          "suggested_price": 35000
+        },
+        {
+          "id": "fast_003_large",
+          "size": "large (15 inch)",
+          "unit": "pizza",
+          "suggested_price": 45000
+        }
+      ],
+      "tags": ["pizza", "italian"],
+      "stock_unit": "pizzas",
+      "is_alcoholic": false
+    },
+    {
+      "id": "fast_004",
+      "name": "Burger",
+      "category": "fast_food",
+      "image": "fast-food/burger.webp",
+      "description": "Beef or chicken burger",
+      "variants": [
+        {
+          "id": "fast_004_regular",
+          "size": "regular",
+          "unit": "burger",
+          "suggested_price": 12000
+        },
+        {
+          "id": "fast_004_deluxe",
+          "size": "deluxe",
+          "unit": "burger",
+          "suggested_price": 18000
+        }
+      ],
+      "tags": ["burger", "fast-food"],
+      "stock_unit": "burgers",
+      "is_alcoholic": false
+    },
+    {
+      "id": "fast_005",
+      "name": "Shawarma",
+      "category": "fast_food",
+      "image": "fast-food/shawarma.webp",
+      "description": "Wrapped meat with vegetables",
+      "variants": [
+        {
+          "id": "fast_005_regular",
+          "size": "regular",
+          "unit": "wrap",
+          "suggested_price": 10000
+        },
+        {
+          "id": "fast_005_large",
+          "size": "large",
+          "unit": "wrap",
+          "suggested_price": 15000
+        }
+      ],
+      "tags": ["shawarma", "wrap", "middle-eastern"],
+      "stock_unit": "wraps",
+      "is_alcoholic": false
+    },
+    {
+      "id": "snack_001",
+      "name": "Samosa",
+      "category": "snacks",
+      "image": "snacks/samosa.webp",
+      "description": "Fried pastry with meat or veg filling",
+      "variants": [
+        {
+          "id": "snack_001_piece",
+          "size": "piece",
+          "unit": "piece",
+          "suggested_price": 1500
+        }
+      ],
+      "tags": ["samosa", "pastry", "fried", "popular"],
+      "stock_unit": "pieces",
+      "is_alcoholic": false
+    },
+    {
+      "id": "snack_002",
+      "name": "Mandazi",
+      "category": "snacks",
+      "image": "snacks/mandazi.webp",
+      "description": "Fried dough, slightly sweet",
+      "variants": [
+        {
+          "id": "snack_002_piece",
+          "size": "piece",
+          "unit": "piece",
+          "suggested_price": 1000
+        }
+      ],
+      "tags": ["mandazi", "fried", "sweet", "traditional"],
+      "stock_unit": "pieces",
+      "is_alcoholic": false
+    },
+    {
+      "id": "snack_003",
+      "name": "Roasted Groundnuts",
+      "category": "snacks",
+      "image": "snacks/roasted-groundnuts.webp",
+      "description": "Roasted peanuts",
+      "variants": [
+        {
+          "id": "snack_003_cup",
+          "size": "cup",
+          "unit": "cup",
+          "suggested_price": 2000
+        }
+      ],
+      "tags": ["groundnuts", "peanuts", "roasted", "bar-snack"],
+      "stock_unit": "cups",
+      "is_alcoholic": false
+    },
+    {
+      "id": "snack_004",
+      "name": "Popcorn",
+      "category": "snacks",
+      "image": "snacks/popcorn.webp",
+      "description": "Salted or caramel popcorn",
+      "variants": [
+        {
+          "id": "snack_004_small",
+          "size": "small",
+          "unit": "bowl",
+          "suggested_price": 3000
+        },
+        {
+          "id": "snack_004_large",
+          "size": "large",
+          "unit": "bowl",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["popcorn", "snack"],
+      "stock_unit": "bowls",
+      "is_alcoholic": false
+    },
+    {
+      "id": "breakfast_001",
+      "name": "Rolex",
+      "category": "breakfast",
+      "image": "breakfast/rolex.webp",
+      "description": "Chapati rolled with egg omelette",
+      "variants": [
+        {
+          "id": "breakfast_001_plain",
+          "size": "plain",
+          "unit": "rolex",
+          "suggested_price": 3000
+        },
+        {
+          "id": "breakfast_001_with_veg",
+          "size": "with vegetables",
+          "unit": "rolex",
+          "suggested_price": 4000
+        }
+      ],
+      "tags": ["rolex", "chapati", "egg", "street-food", "popular"],
+      "stock_unit": "pieces",
+      "is_alcoholic": false
+    },
+    {
+      "id": "breakfast_002",
+      "name": "Katogo",
+      "category": "breakfast",
+      "image": "breakfast/katogo.webp",
+      "description": "Matooke and beans breakfast",
+      "variants": [
+        {
+          "id": "breakfast_002_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 6000
+        }
+      ],
+      "tags": ["katogo", "breakfast", "traditional", "matooke"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "breakfast_003",
+      "name": "Kikomando",
+      "category": "breakfast",
+      "image": "breakfast/kikomando.webp",
+      "description": "Chapati with beans",
+      "variants": [
+        {
+          "id": "breakfast_003_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 4000
+        }
+      ],
+      "tags": ["kikomando", "breakfast", "chapati", "beans"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "delicacy_001",
+      "name": "Nsenene (Grasshoppers)",
+      "category": "local_delicacies",
+      "image": "local-delicacies/nsenene.webp",
+      "description": "Fried grasshoppers, seasonal",
+      "variants": [
+        {
+          "id": "delicacy_001_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 10000
+        }
+      ],
+      "tags": ["nsenene", "grasshoppers", "seasonal", "delicacy", "traditional"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "delicacy_002",
+      "name": "White Ants (Nswaa)",
+      "category": "local_delicacies",
+      "image": "local-delicacies/white-ants.webp",
+      "description": "Fried flying ants, seasonal",
+      "variants": [
+        {
+          "id": "delicacy_002_cup",
+          "size": "cup",
+          "unit": "cup",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["white-ants", "seasonal", "delicacy", "traditional"],
+      "stock_unit": "cups",
+      "is_alcoholic": false
+    },
+    {
+      "id": "delicacy_003",
+      "name": "Malakwang",
+      "category": "local_delicacies",
+      "image": "local-delicacies/malakwang.webp",
+      "description": "Traditional vegetable dish with groundnut paste",
+      "variants": [
+        {
+          "id": "delicacy_003_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 7000
+        }
+      ],
+      "tags": ["malakwang", "vegetable", "traditional", "northern-uganda"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    },
+    {
+      "id": "delicacy_004",
+      "name": "Smoked Fish",
+      "category": "local_delicacies",
+      "image": "local-delicacies/smoked-fish.webp",
+      "description": "Traditionally smoked fish",
+      "variants": [
+        {
+          "id": "delicacy_004_small",
+          "size": "small",
+          "unit": "fish",
+          "suggested_price": 8000
+        }
+      ],
+      "tags": ["fish", "smoked", "traditional"],
+      "stock_unit": "fish",
+      "is_alcoholic": false
+    },
+    {
+      "id": "delicacy_005",
+      "name": "Silver Fish (Mukene)",
+      "category": "local_delicacies",
+      "image": "local-delicacies/mukene.webp",
+      "description": "Dried small fish from Lake Victoria",
+      "variants": [
+        {
+          "id": "delicacy_005_plate",
+          "size": "plate",
+          "unit": "plate",
+          "suggested_price": 5000
+        }
+      ],
+      "tags": ["mukene", "fish", "dried", "lake-victoria"],
+      "stock_unit": "plates",
+      "is_alcoholic": false
+    }
+  ]
+}

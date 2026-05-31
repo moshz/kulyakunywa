@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kulyakunywa - Modern Business Management System</title>
+    <meta name="description" content="Streamline your restaurant operations with QR ordering, real-time analytics, and seamless payment processing. Built for Ugandan restaurants." />
+    <meta name="author" content="kulyakunywa" />
+
+    <meta property="og:title" content="kulyakunywa - Modern business Management System" />
+    <meta property="og:description" content="Streamline your restaurant operations with QR ordering, real-time analytics, and seamless payment processing. Built for Ugandan restaurants." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kulyakunywa.com" />
+    <meta property="og:image" content="https://kulyakunywa.com/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@kulyakunywa" />
+    <meta name="twitter:title" content="kulyakunywa - Modern Restaurant Management System" />
+    <meta name="twitter:description" content="Streamline your restaurant operations with QR ordering, real-time analytics, and seamless payment processing." />
+    <meta name="twitter:image" content="https://kulyakunywa.com/og-image.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#059669" />
+    <meta name="msapplication-TileColor" content="#059669" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script>
+      (function() {
+        try {
+          var theme = localStorage.getItem("theme");
+          if (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+          if (theme === "dark") document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
